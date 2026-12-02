@@ -4,13 +4,6 @@ export const company = {
   description:
     "GNR ECOM LLC is a contemporary retail marketplace for electronics, home, beauty, gaming, fashion, and everyday essentials — bold products selected for quality, value, and modern living.",
   email: "gnrecomllc@gmail.com",
-  address: {
-    street: "39211 E ARCHER DR",
-    city: "HARRISON TWP",
-    state: "MI",
-    zip: "48045",
-    country: "United States",
-  },
   social: {
     instagram: "",
     facebook: "",
