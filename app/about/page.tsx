@@ -32,7 +32,7 @@ export default function AboutPage() {
               merchandising energy, and real value.
             </p>
             <p className="mt-4">
-              Based in Harrison Township, Michigan, we work with reliable suppliers to offer a
+              We work with reliable suppliers to offer a
               polished shopping experience that feels like a modern flagship store. Every product
               in our catalog is selected with care, and our team is committed to making browsing,
               ordering, and returns feel simple and convenient.
